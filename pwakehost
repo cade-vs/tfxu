@@ -4,7 +4,7 @@
 ##  PWAKEHOST -- sends wakeonlan packet to wake a machine by MAC address
 ##          this is part of the TXFU collection of tools
 ##
-##  2025-2026 (c) Vladi Belperchinov-Shabanski "Cade"
+##       2026 (c) Vladi Belperchinov-Shabanski "Cade"
 ##                <cade@noxrun.com>
 ##          http://cade.noxrun.com
 ##
